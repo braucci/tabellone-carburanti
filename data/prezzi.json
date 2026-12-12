@@ -2,56 +2,56 @@
  "schema": 2,
  "app": "tabellone-carburanti",
  "versione": "1.2.0",
- "generato_il": "2026-12-11T09:40:05+01:00",
+ "generato_il": "2026-12-12T11:40:05+01:00",
  "rete": "Autostradale",
  "fonte": {
   "url": "https://www.mimit.gov.it/images/stories/carburanti/MediaNazionaleAutostradale.csv",
   "formato": "csv",
   "esito": "ok",
-  "data": "2026-12-11",
+  "data": "2026-12-12",
   "data_dedotta": false
  },
- "rilevazione": "2026-12-11",
+ "rilevazione": "2026-12-12",
  "tabellone": [
   {
    "chiave": "gasolio",
    "carburante": "GASOLIO",
    "unita": "€/l",
    "erogazione": "SELF",
-   "prezzo": 2.2,
-   "data": "2026-12-11",
-   "variazione": -0.002,
-   "data_precedente": "2026-12-10"
+   "prezzo": 2.194,
+   "data": "2026-12-12",
+   "variazione": -0.006,
+   "data_precedente": "2026-12-11"
   },
   {
    "chiave": "benzina",
    "carburante": "BENZINA",
    "unita": "€/l",
    "erogazione": "SELF",
-   "prezzo": 1.922,
-   "data": "2026-12-11",
-   "variazione": -0.002,
-   "data_precedente": "2026-12-10"
+   "prezzo": 1.919,
+   "data": "2026-12-12",
+   "variazione": -0.003,
+   "data_precedente": "2026-12-11"
   },
   {
    "chiave": "gpl",
    "carburante": "GPL",
    "unita": "€/l",
    "erogazione": "SERVITO",
-   "prezzo": 0.935,
-   "data": "2026-12-11",
-   "variazione": -0.002,
-   "data_precedente": "2026-12-10"
+   "prezzo": 0.934,
+   "data": "2026-12-12",
+   "variazione": -0.001,
+   "data_precedente": "2026-12-11"
   },
   {
    "chiave": "metano",
    "carburante": "METANO",
    "unita": "€/kg",
    "erogazione": "SERVITO",
-   "prezzo": 2.135,
-   "data": "2026-12-11",
-   "variazione": -0.003,
-   "data_precedente": "2026-12-10"
+   "prezzo": 2.137,
+   "data": "2026-12-12",
+   "variazione": 0.002,
+   "data_precedente": "2026-12-11"
   }
  ],
  "storico": {
@@ -1025,6 +1025,24 @@
    "metano": {
     "erogazione": "SERVITO",
     "prezzo": 2.135
+   }
+  },
+  "2026-12-12": {
+   "gasolio": {
+    "erogazione": "SELF",
+    "prezzo": 2.194
+   },
+   "benzina": {
+    "erogazione": "SELF",
+    "prezzo": 1.919
+   },
+   "gpl": {
+    "erogazione": "SERVITO",
+    "prezzo": 0.934
+   },
+   "metano": {
+    "erogazione": "SERVITO",
+    "prezzo": 2.137
    }
   }
  }
