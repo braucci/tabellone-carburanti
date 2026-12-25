@@ -2,16 +2,16 @@
  "schema": 2,
  "app": "tabellone-carburanti",
  "versione": "1.2.0",
- "generato_il": "2026-12-24T09:40:06+01:00",
+ "generato_il": "2026-12-25T09:40:06+01:00",
  "rete": "Autostradale",
  "fonte": {
   "url": "https://www.mimit.gov.it/images/stories/carburanti/MediaNazionaleAutostradale.csv",
   "formato": "csv",
   "esito": "ok",
-  "data": "2026-12-24",
+  "data": "2026-12-25",
   "data_dedotta": false
  },
- "rilevazione": "2026-12-24",
+ "rilevazione": "2026-12-25",
  "tabellone": [
   {
    "chiave": "gasolio",
@@ -19,9 +19,9 @@
    "unita": "€/l",
    "erogazione": "SELF",
    "prezzo": 2.162,
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "variazione": 0.0,
-   "data_precedente": "2026-12-23"
+   "data_precedente": "2026-12-24"
   },
   {
    "chiave": "benzina",
@@ -29,9 +29,9 @@
    "unita": "€/l",
    "erogazione": "SELF",
    "prezzo": 1.911,
-   "data": "2026-12-24",
-   "variazione": 0.001,
-   "data_precedente": "2026-12-23"
+   "data": "2026-12-25",
+   "variazione": 0.0,
+   "data_precedente": "2026-12-24"
   },
   {
    "chiave": "gpl",
@@ -39,19 +39,19 @@
    "unita": "€/l",
    "erogazione": "SERVITO",
    "prezzo": 0.933,
-   "data": "2026-12-24",
+   "data": "2026-12-25",
    "variazione": 0.0,
-   "data_precedente": "2026-12-23"
+   "data_precedente": "2026-12-24"
   },
   {
    "chiave": "metano",
    "carburante": "METANO",
    "unita": "€/kg",
    "erogazione": "SERVITO",
-   "prezzo": 2.151,
-   "data": "2026-12-24",
-   "variazione": -0.005,
-   "data_precedente": "2026-12-23"
+   "prezzo": 2.15,
+   "data": "2026-12-25",
+   "variazione": -0.001,
+   "data_precedente": "2026-12-24"
   }
  ],
  "storico": {
@@ -1259,6 +1259,24 @@
    "metano": {
     "erogazione": "SERVITO",
     "prezzo": 2.151
+   }
+  },
+  "2026-12-25": {
+   "gasolio": {
+    "erogazione": "SELF",
+    "prezzo": 2.162
+   },
+   "benzina": {
+    "erogazione": "SELF",
+    "prezzo": 1.911
+   },
+   "gpl": {
+    "erogazione": "SERVITO",
+    "prezzo": 0.933
+   },
+   "metano": {
+    "erogazione": "SERVITO",
+    "prezzo": 2.15
    }
   }
  }
